@@ -1,0 +1,14 @@
+{
+  "HomePage": {
+    "title": "Discover Your Stars",
+    "getHoroscopeButton": "Get Your Horoscope"
+  },
+  "Header": {
+    "home": "Home",
+    "predict": "Predict",
+    "premium": "Premium",
+    "account": "Account",
+    "login": "Login",
+    "logout": "Logout"
+  }
+}

@@ -1,0 +1,15 @@
+export type UserRole = 'user' | 'admin' | 'moderator';
+
+export interface User {
+  id: string;
+  username: string;
+  email: string;
+  role: UserRole;
+  subscriptionStatus: 'active' | 'expired' | 'cancelled' | 'none';
+}
+
+export interface ApiResponse<T> {
+  success: boolean;
+  data: T | null;
+  error?: string;
+}
